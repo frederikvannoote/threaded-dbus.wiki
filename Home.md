@@ -1,0 +1,3 @@
+Welcome to the threaded-dbus wiki!
+
+In most applications, dbus handling occurs in the main thread. In case the main thread is doing something useful, the dbus handling cannot happen during that time. It can't even return it is locked...
